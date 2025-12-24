@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions | Grow on Trip</title>
+    <meta name="description"
+        content="Terms and conditions for Grow on Trip retreats. Read our policies on eligibility, payments, refunds, safety, and more.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Animate on Scroll -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Additional styles specific to Terms page */
+        .terms-hero {
+            padding-top: 120px;
+            padding-bottom: 60px;
+            background: linear-gradient(135deg, #0891B2 0%, #8B5CF6 100%);
+            text-align: center;
+            color: white;
+        }
+
+        .terms-hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .terms-hero p {
+            font-size: 1.25rem;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .terms-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem;
+        }
+
+        .terms-nav {
+            position: fixed;
+            top: 120px;
+            right: 2rem;
+            background: white;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            max-width: 320px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 2px solid transparent;
+            background-clip: padding-box;
+        }
+
+        .terms-nav.minimized {
+            padding: 0;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            box-shadow: 0 4px 12px rgba(8, 145, 178, 0.3);
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+        }
+
+        .terms-nav.minimized .nav-content {
+            opacity: 0;
+            visibility: hidden;
+            height: 0;
+            overflow: hidden;
+        }
+
+        .terms-nav.minimized .nav-toggle {
+            color: white;
+        }
+
+        .nav-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .terms-nav h3 {
+            font-size: 1.125rem;
+            margin-bottom: 0;
+            color: var(--text-primary);
+        }
+
+        .nav-toggle {
+            background: none;
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: var(--primary);
+            transition: all 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .nav-toggle:hover {
+            background: linear-gradient(135deg, rgba(8, 145, 178, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+            transform: rotate(90deg);
+        }
+
+        .terms-nav.minimized .nav-toggle {
+            width: 60px;
+            height: 60px;
+            margin: 0;
+        }
+
+        .terms-nav.minimized .nav-toggle:hover {
+            transform: scale(1.1) rotate(0deg);
+        }
+
+        .nav-content {
+            transition: all 0.4s ease;
+        }
+
+        .terms-nav ul {
+            display: flex;
+            flex-direction: column;
+            gap: 0.375rem;
+            max-height: calc(100vh - 300px);
+            overflow-y: auto;
+            padding-right: 0.5rem;
+        }
+
+        .terms-nav ul::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .terms-nav ul::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        .terms-nav ul::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 10px;
+        }
+
+        .terms-nav a {
+            display: block;
+            padding: 0.625rem 1rem;
+            color: var(--text-secondary);
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+            font-size: 0.9375rem;
+            border-left: 3px solid transparent;
+        }
+
+        .terms-nav a:hover {
+            background: linear-gradient(135deg, rgba(8, 145, 178, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+            color: var(--primary);
+            transform: translateX(4px);
+            border-left-color: var(--primary);
+        }
+
+        .terms-section {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            scroll-margin-top: 280px;
+            /* Header (80px) + Sticky nav (200px) */
+        }
+
+        .terms-section:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .terms-section h2 {
+            font-size: 2rem;
+            color: var(--text-primary);
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid transparent;
+            border-image: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
+            border-image-slice: 1;
+        }
+
+        .terms-section h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .terms-section h3::before {
+            content: "";
+            width: 6px;
+            height: 32px;
+            background: var(--gradient-primary);
+            border-radius: 3px;
+        }
+
+        .terms-section p,
+        .terms-section li {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        .terms-section ul,
+        .terms-section ol {
+            padding-left: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .terms-section li {
+            margin-bottom: 0.75rem;
+            position: relative;
+        }
+
+        .terms-section ul li::marker {
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .terms-section strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(8, 145, 178, 0.05) 0%, rgba(139, 92, 246, 0.05) 100%);
+            border-left: 4px solid var(--primary);
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            margin: 1.5rem 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .contact-cta {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 3rem;
+            border-radius: 1.5rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .contact-cta h3 {
+            font-size: 2rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .contact-cta p {
+            font-size: 1.125rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 2rem;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            background: white;
+            color: var(--primary);
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .contact-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .terms-nav {
+                right: 1rem;
+                top: 100px;
+                max-width: calc(100vw - 2rem);
+            }
+
+            .terms-nav.minimized {
+                right: 1rem;
+            }
+
+            .terms-nav h3 {
+                font-size: 1rem;
+            }
+
+            .terms-nav a {
+                font-size: 0.875rem;
+                padding: 0.5rem 0.75rem;
+            }
+
+            .terms-section {
+                padding: 2rem 1.5rem;
+            }
+
+            .terms-section h2 {
+                font-size: 1.75rem;
+            }
+
+            .terms-section h3 {
+                font-size: 1.25rem;
+            }
+
+            .contact-links {
+                flex-direction: column;
+                align-items: stretch;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header id="header">
+        <nav class="container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <h1>Grow<span>onTrip</span></h1>
+                </a>
+            </div>
+
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#niches">Retreats</a></li>
+                <li><a href="index.html#rishikesh">Rishikesh</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#book" class="btn-primary">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="terms-hero">
+        <div class="container">
+            <h1 data-aos="fade-up">Terms & Conditions</h1>
+            <p data-aos="fade-up" data-aos-delay="200">
+                Building a community of trust, transparency, and transformation through intentional travel
+            </p>
+        </div>
+    </section>
+
+    <!-- Terms Content -->
+    <div class="terms-content">
+        <!-- Quick Navigation -->
+        <div class="terms-nav" id="terms-nav" data-aos="fade-left">
+            <div class="nav-header">
+                <h3>Quick Navigation</h3>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="nav-content">
+                <ul>
+                    <li><a href="#eligibility">1. Eligibility</a></li>
+                    <li><a href="#booking">2. Booking Process</a></li>
+                    <li><a href="#payments">3. Payments & Refunds</a></li>
+                    <li><a href="#inclusions">4. Inclusions & Exclusions</a></li>
+                    <li><a href="#conduct">5. Conduct & Safety</a></li>
+                    <li><a href="#safety">6. Safety & Inclusivity</a></li>
+                    <li><a href="#media">7. Media & Content</a></li>
+                    <li><a href="#modifications">8. Trip Modifications</a></li>
+                    <li><a href="#contact">9. Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Section 1: Eligibility -->
+        <section id="eligibility" class="terms-section" data-aos="fade-up">
+            <h2>1. Eligibility & Community Standards</h2>
+            <p>
+                Grow on Trip retreats are designed for individuals seeking authentic connections, personal growth, and
+                transformative experiences. We curate each group to ensure the right mix of energy, intentions, and
+                compatibility.
+            </p>
+            <div class="highlight-box">
+                <p>
+                    <strong>Important:</strong> We reserve the right to decline participation if we believe it would
+                    disrupt the group dynamic or compromise the experience for others. We're not trying to exclude —
+                    we're creating intentional, cohesive communities.
+                </p>
+            </div>
+            <p>
+                All participants must be 18 years or older unless accompanied by a parent/guardian. We welcome solo
+                travelers, groups, and everyone in between.
+            </p>
+        </section>
+
+        <!-- Section 2: Booking Process -->
+        <section id="booking" class="terms-section" data-aos="fade-up">
+            <h2>2. Application & Booking Process</h2>
+            <p>Here's how our retreat booking process works:</p>
+            <ol>
+                <li><strong>Submit Application:</strong> Fill out the booking form on our website with your details and
+                    retreat preferences.</li>
+                <li><strong>Confirmation:</strong> Our team will review your application and confirm your spot within
+                    24-48 hours.</li>
+                <li><strong>Payment Details:</strong> Once confirmed, you'll receive payment instructions and retreat
+                    details.</li>
+                <li><strong>Secure Your Spot:</strong> Complete the initial payment (30% advance) to lock in your
+                    booking.</li>
+                <li><strong>Final Payment:</strong> The remaining 70% is due 7 days before the retreat start date.</li>
+            </ol>
+            <p>
+                <strong>Note:</strong> If payment is not received by the deadline, your spot may be released to others
+                on the waitlist.
+            </p>
+        </section>
+
+        <!-- Section 3: Payments & Refunds -->
+        <section id="payments" class="terms-section" data-aos="fade-up">
+            <h2>3. Payments & Refunds</h2>
+
+            <h3>Payment Methods</h3>
+            <p>
+                We accept payments via UPI, bank transfer, credit/debit cards, and other secure payment methods. You'll
+                receive clear instructions after your booking is confirmed.
+            </p>
+
+            <h3>Refund Policy</h3>
+            <ul>
+                <li><strong>30+ days before retreat:</strong> Full refund minus ₹500 processing fee</li>
+                <li><strong>15-29 days before retreat:</strong> 50% refund</li>
+                <li><strong>Less than 15 days before retreat:</strong> No refund, but you can transfer your spot to
+                    someone else or move to a future retreat</li>
+                <li><strong>Retreat cancelled by us:</strong> 100% full refund or credit towards future retreats</li>
+            </ul>
+
+            <h3>Processing Time</h3>
+            <p>
+                All refunds are processed within 7-10 business days and will be credited to your original payment
+                method.
+            </p>
+
+            <div class="highlight-box">
+                <p>
+                    <strong>Flexible Options:</strong> Life happens. If you can't make it, you can transfer your booking
+                    to a friend or choose a different retreat date (subject to availability).
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 4: Inclusions & Exclusions -->
+        <section id="inclusions" class="terms-section" data-aos="fade-up">
+            <h2>4. Trip Inclusions & Exclusions</h2>
+
+            <h3>What's Included</h3>
+            <ul>
+                <li>Accommodation (shared rooms as specified in retreat details)</li>
+                <li>All meals - breakfast, lunch, and dinner</li>
+                <li>Organized activities, workshops, and sessions</li>
+                <li>Local sightseeing and excursions mentioned in itinerary</li>
+                <li>Internal transportation (during the retreat)</li>
+                <li>On-ground support and retreat facilitators</li>
+                <li>Welcome kit and retreat materials</li>
+            </ul>
+
+            <h3>What's NOT Included</h3>
+            <ul>
+                <li>Transportation to/from the retreat location (you arrange your own travel to the starting point)</li>
+                <li>Travel insurance (highly recommended)</li>
+                <li>Personal expenses (shopping, extra snacks, etc.)</li>
+                <li>Medical expenses or medications</li>
+                <li>Activities not mentioned in the itinerary</li>
+                <li>Room upgrades (available on request for additional cost)</li>
+            </ul>
+        </section>
+
+        <!-- Section 5: Conduct & Safety -->
+        <section id="conduct" class="terms-section" data-aos="fade-up">
+            <h2>5. Safety, Conduct & Liability</h2>
+
+            <h3>Expected Behavior</h3>
+            <p>
+                All participants are expected to behave respectfully, responsibly, and with consideration for the group.
+                We're building a community — let's keep it positive and supportive.
+            </p>
+            <ul>
+                <li>Respect fellow participants, local communities, and the environment</li>
+                <li>Follow the retreat schedule and guidelines</li>
+                <li>Moderate alcohol consumption; substance abuse is strictly prohibited</li>
+                <li>Maintain confidentiality of what's shared in group sessions</li>
+            </ul>
+
+            <h3>Liability</h3>
+            <p>
+                While we take every precaution to ensure your safety, Grow on Trip is <strong>not liable</strong> for:
+            </p>
+            <ul>
+                <li>Loss, theft, or damage to personal belongings</li>
+                <li>Personal injury, illness, or accidents during the retreat</li>
+                <li>Circumstances beyond our control (natural disasters, political unrest, etc.)</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p>
+                    <strong>We strongly recommend purchasing travel insurance</strong> to cover medical emergencies,
+                    trip cancellations, and personal belongings.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 6: Safety & Inclusivity -->
+        <section id="safety" class="terms-section" data-aos="fade-up">
+            <h2>6. Safety & Inclusivity</h2>
+            <p>
+                Your safety and comfort are our top priorities. We are committed to creating safe, inclusive spaces for
+                all participants, especially solo travelers and women.
+            </p>
+
+            <h3>Safety Measures</h3>
+            <ul>
+                <li>Verified, safe accommodations with security</li>
+                <li>Trusted, background-checked facilitators and team members</li>
+                <li>Group orientation and regular check-ins</li>
+                <li>Emergency contact numbers shared before retreat</li>
+                <li>Buddy system and group activities to ensure no one feels isolated</li>
+            </ul>
+
+            <h3>Inclusivity</h3>
+            <p>
+                We welcome people of all genders, sexual orientations, backgrounds, and identities. Discrimination,
+                harassment, or disrespectful behavior will not be tolerated and may result in immediate removal from the
+                retreat without refund.
+            </p>
+        </section>
+
+        <!-- Section 7: Media & Content -->
+        <section id="media" class="terms-section" data-aos="fade-up">
+            <h2>7. Media Release & Use of Content</h2>
+            <p>
+                We love capturing the magic of our retreats through photos and videos. These help us share our community
+                and inspire future participants.
+            </p>
+            <p>
+                <strong>By participating in a Grow on Trip retreat, you consent to:</strong>
+            </p>
+            <ul>
+                <li>Being photographed and/or recorded during retreat activities</li>
+                <li>Having your photos/videos used for marketing, social media, and promotional purposes</li>
+                <li>Testimonials and feedback being shared on our platforms</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p>
+                    <strong>Opt-Out Option:</strong> If you prefer not to be featured, please inform us in writing
+                    before the retreat starts. We'll do our best to accommodate your request.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 8: Modifications -->
+        <section id="modifications" class="terms-section" data-aos="fade-up">
+            <h2>8. Itinerary & Trip Modifications</h2>
+            <p>
+                While we carefully plan every detail, sometimes changes happen due to weather, local conditions,
+                logistics, or unforeseen circumstances.
+            </p>
+            <p>
+                We reserve the right to:
+            </p>
+            <ul>
+                <li>Modify activities, timings, or locations as needed</li>
+                <li>Postpone or cancel a retreat (with full refunds or alternative dates)</li>
+                <li>Make substitutions to ensure the best possible experience</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p>
+                    <strong>Trust the process:</strong> Some of the best moments happen spontaneously. We'll always
+                    prioritize your safety and experience.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact CTA -->
+        <section id="contact" class="contact-cta" data-aos="fade-up">
+            <h3>Have Questions?</h3>
+            <p>
+                We're here to help! Reach out anytime for support, clarifications, or just to chat about your upcoming
+                adventure.
+            </p>
+            <div class="contact-links">
+                <a href="mailto:hello@growontrip.com" class="contact-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                        <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                    Email Us
+                </a>
+                <a href="tel:+919201667130" class="contact-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    Call Us
+                </a>
+                <a href="index.html#book" class="contact-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12" />
+                        <polyline points="12 5 19 12 12 19" />
+                    </svg>
+                    Book a Retreat
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Grow<span>onTrip</span></h3>
+                    <p>Transform through travel, grow through connection</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/growontrip" target="_blank" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="https://facebook.com/growontrip" target="_blank" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <a href="https://youtube.com/@growontrip" target="_blank" aria-label="YouTube">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html#niches">Retreat Types</a></li>
+                            <li><a href="index.html#rishikesh">Rishikesh Retreat</a></li>
+                            <li><a href="index.html#about">About Us</a></li>
+                            <li><a href="index.html#testimonials">Success Stories</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="index.html#faq">FAQ</a></li>
+                            <li><a href="index.html#book">Contact Us</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="terms.html">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Newsletter</h4>
+                        <p>Get updates on new retreats and exclusive offers</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email" required>
+                            <button type="submit">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12" />
+                                    <polyline points="12 5 19 12 12 19" />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Grow on Trip. All rights reserved. Crafted with ❤️ for transformative journeys.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 100
+        });
+
+        // Toggle Quick Navigation
+        const termsNav = document.getElementById('terms-nav');
+        const navToggle = document.getElementById('nav-toggle');
+
+        // Check if user has a saved preference
+        const navMinimized = localStorage.getItem('termsNavMinimized') === 'true';
+        if (navMinimized) {
+            termsNav.classList.add('minimized');
+        }
+
+        navToggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            termsNav.classList.toggle('minimized');
+            // Save preference
+            localStorage.setItem('termsNavMinimized', termsNav.classList.contains('minimized'));
+        });
+
+        // Close navigation after clicking a link (on mobile)
+        document.querySelectorAll('.terms-nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth < 768) {
+                    termsNav.classList.add('minimized');
+                    localStorage.setItem('termsNavMinimized', 'true');
+                }
+            });
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    // Account for header (80px) + sticky nav height (~200px) + some padding
+                    const offsetTop = target.offsetTop - 280;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+
+        if (mobileMenuToggle) {
+            mobileMenuToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+                mobileMenuToggle.classList.toggle('active');
+            });
+        }
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+
+</html>

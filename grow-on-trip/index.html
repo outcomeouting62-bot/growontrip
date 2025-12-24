@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grow on Trip | Transform Through Travel, Grow Through Connection</title>
+    <meta name="description"
+        content="Experience budget-friendly, niche-based retreats across India. For entrepreneurs, creators, actors, and groups seeking growth, connection, and transformation.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Animate on Scroll -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header id="header">
+        <nav class="container">
+            <div class="nav-brand">
+                <h1>Grow<span>onTrip</span></h1>
+            </div>
+
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#niches">Retreats</a></li>
+                <li><a href="#rishikesh">Rishikesh</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Stories</a></li>
+                <li><a href="#book" class="btn-primary">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slideshow" id="hero-slideshow"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="container">
+                <h2 data-aos="fade-up" data-aos-duration="1000">
+                    Connect, Collaborate,<br>
+                    <span class="gradient-text">Grow Together</span>
+                </h2>
+                <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+                    Join like-minded people for authentic retreats where we share knowledge, build connections, and grow
+                    together - not just travel, but transformation through community
+                </p>
+                <div class="hero-cta" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
+                    <a href="#rishikesh" class="btn-primary btn-large">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                fill="currentColor" />
+                        </svg>
+                        Join Our January Retreat
+                    </a>
+                    <a href="#past-retreat" class="btn-secondary btn-large">See What Happened in Sept</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Niche Categories Section -->
+    <section id="niches" class="niches-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Tailored For You</span>
+                <h2>Find Your Perfect Retreat</h2>
+                <p>Curated experiences designed for different communities and goals</p>
+            </div>
+
+            <div class="niches-grid">
+                <!-- Entrepreneurs -->
+                <div class="niche-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="niche-icon entrepreneur-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                            <line x1="12" y1="22.08" x2="12" y2="12" />
+                        </svg>
+                    </div>
+                    <h3>For Entrepreneurs</h3>
+                    <p>Network with fellow founders, strategize your next move, and recharge away from the hustle</p>
+                    <ul class="niche-features">
+                        <li>Strategy workshops</li>
+                        <li>Mastermind sessions</li>
+                        <li>Investor networking</li>
+                    </ul>
+                </div>
+
+                <!-- Creators -->
+                <div class="niche-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="niche-icon creator-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18" />
+                            <line x1="7" y1="2" x2="7" y2="22" />
+                            <line x1="17" y1="2" x2="17" y2="22" />
+                            <line x1="2" y1="12" x2="22" y2="12" />
+                            <line x1="2" y1="7" x2="7" y2="7" />
+                            <line x1="2" y1="17" x2="7" y2="17" />
+                            <line x1="17" y1="17" x2="22" y2="17" />
+                            <line x1="17" y1="7" x2="22" y2="7" />
+                        </svg>
+                    </div>
+                    <h3>For Creators</h3>
+                    <p>Create incredible content, collaborate with other creators, and find fresh inspiration</p>
+                    <ul class="niche-features">
+                        <li>Content creation challenges</li>
+                        <li>Collaboration opportunities</li>
+                        <li>Brand partnership intro</li>
+                    </ul>
+                </div>
+
+                <!-- Actors -->
+                <div class="niche-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="niche-icon actor-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polygon points="5 3 19 12 5 21 5 3" />
+                        </svg>
+                    </div>
+                    <h3>For Actors & Performers</h3>
+                    <p>Workshops, showcases, and networking with industry professionals in inspiring settings</p>
+                    <ul class="niche-features">
+                        <li>Performance workshops</li>
+                        <li>Industry networking</li>
+                        <li>Showcase opportunities</li>
+                    </ul>
+                </div>
+
+                <!-- Bachelors -->
+                <div class="niche-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="niche-icon bachelor-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3>For Bachelors & Groups</h3>
+                    <p>Celebrate milestones with adventure, bonding activities, and unforgettable memories</p>
+                    <ul class="niche-features">
+                        <li>Adventure activities</li>
+                        <li>Group bonding games</li>
+                        <li>Celebration experiences</li>
+                    </ul>
+                </div>
+
+                <!-- Custom -->
+                <div class="niche-card niche-card-highlight" data-aos="fade-up" data-aos-delay="500">
+                    <div class="niche-icon custom-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                            <path d="M2 17l10 5 10-5" />
+                            <path d="M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h3>Custom Group Retreats</h3>
+                    <p>Design your own experience for teams, communities, or special interest groups</p>
+                    <ul class="niche-features">
+                        <li>Tailored itineraries</li>
+                        <li>Flexible dates & locations</li>
+                        <li>Personalized activities</li>
+                    </ul>
+                    <a href="#book" class="btn-secondary btn-small">Plan Custom Retreat</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rishikesh Featured Retreat -->
+    <section id="rishikesh" class="featured-retreat">
+        <div class="container">
+            <div class="retreat-content">
+                <div class="retreat-info" data-aos="fade-right">
+                    <span class="retreat-badge">First Official Retreat 🎉</span>
+                    <h2>Rishikesh: January 2025</h2>
+                    <p class="retreat-subtitle">Building on our September pilot, this is our first official retreat -
+                        open to everyone who wants to join our growing community</p>
+                    <p class="retreat-date">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                            <line x1="16" y1="2" x2="16" y2="6" />
+                            <line x1="8" y1="2" x2="8" y2="6" />
+                            <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                        January 18-21, 2025 (4 Days / 3 Nights)
+                    </p>
+
+                    <div class="retreat-highlights">
+                        <h4>Experience Includes:</h4>
+                        <ul>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Morning yoga sessions by the Ganges
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                White water rafting adventure
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Growth & networking workshops
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Bonfire nights under the stars
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Local temple & waterfall visits
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                All meals & accommodation
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="retreat-pricing">
+                        <div class="price-tag">
+                            <span class="price">₹12,999</span>
+                            <span class="price-label">per person</span>
+                        </div>
+                        <a href="#book" class="btn-primary btn-large">Book Your Spot</a>
+                    </div>
+                </div>
+
+                <div class="retreat-gallery" data-aos="fade-left">
+                    <div class="gallery-main" id="rishikesh-gallery-main">
+                        <!-- Main image will be inserted by JS -->
+                    </div>
+                    <div class="gallery-thumbs" id="rishikesh-gallery-thumbs">
+                        <!-- Thumbnail images will be inserted by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <span class="section-tag">Our Story</span>
+                    <h2>Built By Community, For Community</h2>
+                    <p>Grow on Trip started in September 2024 with our first pilot retreat in Rishikesh - just a small
+                        group of people wanting to escape the routine, share ideas, and grow together. What happened
+                        exceeded our expectations.</p>
+
+                    <p>We're not a travel company. We're a community of entrepreneurs, creators, and dreamers who
+                        believe the best growth happens when like-minded people connect authentically. Our retreats are
+                        about shared experiences, late-night conversations, collaborative learning, and forming genuine
+                        friendships - all in beautiful, inspiring locations.</p>
+
+                    <p><strong>Our philosophy is simple:</strong> Keep costs low, keep vibes high, keep connections
+                        real. This is our first official retreat launching in January 2025, and we're building this
+                        together.</p>
+
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>Sept '24</h3>
+                            <p>First Retreat</p>
+                        </div>
+                        <div class="stat">
+                            <h3>20</h3>
+                            <p>Entrepreneurs</p>
+                        </div>
+                        <div class="stat">
+                            <h3>Jan '25</h3>
+                            <p>Going Bigger</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-values" data-aos="fade-left">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                                <line x1="7" y1="7" x2="7.01" y2="7" />
+                            </svg>
+                        </div>
+                        <h4>Budget-Friendly</h4>
+                        <p>High-quality experiences at prices that won't stretch your wallet</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                        </div>
+                        <h4>Niche Communities</h4>
+                        <p>Connect with people who share your goals and passions</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                            </svg>
+                        </div>
+                        <h4>Real Growth</h4>
+                        <p>Structured activities designed for personal and professional development</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Past Retreat - September 2024 -->
+    <section id="past-retreat" class="past-retreat-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Where It All Began</span>
+                <h2>September 2024 - Our First Retreat</h2>
+                <p>A small group experiment that proved something special: when like-minded people gather with
+                    intention, magic happens</p>
+            </div>
+
+            <div class="past-retreat-content">
+                <div class="past-retreat-highlights" data-aos="fade-right">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🤝</div>
+                        <h4>Real Connections</h4>
+                        <p>"Came solo, left with a tribe. We still have weekly calls where we share challenges,
+                            brainstorm solutions, and celebrate wins. These connections are gold."</p>
+                        <span class="highlight-author">- Anonymous Entrepreneur</span>
+                    </div>
+
+                    <div class="highlight-card">
+                        <div class="highlight-icon">💡</div>
+                        <h4>Knowledge Sharing</h4>
+                        <p>"Late-night sessions where everyone shared their expertise - from SEO to storytelling to
+                            funding strategies. Better than any paid course."</p>
+                        <span class="highlight-author">- Rahul, Startup Founder</span>
+                    </div>
+
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🌱</div>
+                        <h4>Authentic Growth</h4>
+                        <p>"No forced networking or fake enthusiasm. Just 20 ambitious people being real about their
+                            struggles and wins. I gained two advisors, three potential collaborators, and genuine
+                            friendships."</p>
+                        <span class="highlight-author">- Anonymous Entrepreneur</span>
+                    </div>
+                </div>
+
+                <div class="past-retreat-images" data-aos="fade-left">
+                    <div class="image-grid">
+                        <div class="image-box">
+                            <img src="images/group-bonding.png" alt="Group bonding session">
+                            <div class="image-label">Group Bonding</div>
+                        </div>
+                        <div class="image-box">
+                            <img src="images/morning-yoga.png" alt="Morning yoga by Ganges">
+                            <div class="image-label">Morning Yoga</div>
+                        </div>
+                        <div class="image-box">
+                            <img src="images/river-rafting.png" alt="River rafting adventure">
+                            <div class="image-label">River Rafting</div>
+                        </div>
+                        <div class="image-box">
+                            <img src="images/bonfire-night.png" alt="Bonfire night">
+                            <div class="image-label">Bonfire Nights</div>
+                        </div>
+                    </div>
+                    <p class="past-retreat-note">
+                        <strong>What We Learned:</strong> The best retreats aren't about fancy venues or tourist
+                        activities. They're about creating space for real conversations, shared vulnerability, and
+                        collaborative growth. That's what we're bringing to our January retreat - improved, refined, but
+                        still authentic.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Success Stories</span>
+                <h2>Hear From Our Community</h2>
+                <p>Real experiences from people who've transformed through our retreats</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"20 strangers became a community in 3 days. The conversations we had about building startups,
+                        scaling challenges, and life decisions were worth more than any conference I've paid thousands
+                        for."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">NK</div>
+                        <div>
+                            <h5>Nisha Khanna</h5>
+                            <span>D2C Founder, Delhi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"I went to Rishikesh expecting a fun trip. I came back with 2 beta testers, 3 advisors, and
+                        genuine friends who still meet monthly. The ROI on ₹12,999 is insane."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">VM</div>
+                        <div>
+                            <h5>Vikram Malhotra</h5>
+                            <span>Fintech Entrepreneur, Mumbai</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"As an early-stage founder, I'm always skeptical of 'networking events.' This wasn't that. It was
+                        20 entrepreneurs genuinely helping each other - no BS, no pitches, just real support."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SA</div>
+                        <div>
+                            <h5>Siddharth Agarwal</h5>
+                            <span>EdTech Founder, Bangalore</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Questions?</span>
+                <h2>Everything You Need to Know</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <button class="faq-question">
+                        <span>What's included in the retreat price?</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>All our retreats include accommodation, all meals (breakfast, lunch, dinner), organized
+                            activities and workshops, and on-site support. Transportation to/from the retreat location
+                            is NOT included - you'll need to arrange your own travel to the starting point.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <button class="faq-question">
+                        <span>How do you keep prices so affordable?</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We partner with local accommodations and vendors, book in groups to get better rates, and
+                            keep our margins lean. We also design efficient itineraries that maximize value without
+                            unnecessary costs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <button class="faq-question">
+                        <span>Can I come alone or do I need a group?</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! Most of our participants come solo. That's part of the magic - you'll meet
+                            like-minded people from your niche. We also welcome groups and offer custom retreat planning
+                            for teams of 8+.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <button class="faq-question">
+                        <span>What's your cancellation policy?</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Cancel 30+ days before: Full refund minus ₹500 processing fee. Cancel 15-29 days before: 50%
+                            refund. Cancel less than 15 days before: No refund, but you can transfer your spot to
+                            someone else or move to a future retreat.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                    <button class="faq-question">
+                        <span>How many people attend each retreat?</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We keep groups intimate - typically 15-25 people. This ensures everyone gets personal
+                            attention while still having enough people for great networking and group activities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section id="book" class="booking-section">
+        <div class="container">
+            <div class="booking-content">
+                <div class="booking-info" data-aos="fade-right">
+                    <span class="section-tag">Ready to Transform?</span>
+                    <h2>Reserve Your Spot</h2>
+                    <p>Fill out the form and we'll confirm your booking within 24 hours. Pay just 30% now to secure your
+                        spot, rest before the retreat.</p>
+
+                    <div class="booking-benefits">
+                        <div class="benefit">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            <span>Instant booking confirmation</span>
+                        </div>
+                        <div class="benefit">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            <span>Flexible payment plans</span>
+                        </div>
+                        <div class="benefit">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            <span>Free cancellation up to 30 days</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-info">
+                        <h4>Questions? Reach out!</h4>
+                        <p>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            +91 9201667130
+                        </p>
+                        <p>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                            hello@growontrip.com
+                        </p>
+                    </div>
+                </div>
+
+                <form class="booking-form" id="booking-form" data-aos="fade-left">
+                    <div id="form-message" class="form-message"></div>
+
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="retreat">Select Retreat *</label>
+                        <select id="retreat" name="retreat" required>
+                            <option value="">Choose a retreat...</option>
+                            <option value="rishikesh-jan">Rishikesh - January 18-21, 2025</option>
+                            <option value="upcoming">Upcoming Retreats (Notify Me)</option>
+                            <option value="custom">Custom Group Retreat</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="niche">Your Niche/Interest *</label>
+                        <select id="niche" name="niche" required>
+                            <option value="">Select your category...</option>
+                            <option value="entrepreneur">Entrepreneur/Startup Founder</option>
+                            <option value="creator">Content Creator/Influencer</option>
+                            <option value="actor">Actor/Performer</option>
+                            <option value="bachelor">Bachelor/Bachelorette Group</option>
+                            <option value="team">Corporate Team</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Details (Optional)</label>
+                        <textarea id="message" name="message" rows="4"
+                            placeholder="Any special requirements, dietary restrictions, or questions..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-large" id="submit-btn">
+                        Reserve My Spot
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Grow<span>onTrip</span></h3>
+                    <p>Transform through travel, grow through connection</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/growontrip" target="_blank" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="https://facebook.com/growontrip" target="_blank" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <a href="https://youtube.com/@growontrip" target="_blank" aria-label="YouTube">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#niches">Retreat Types</a></li>
+                            <li><a href="#rishikesh">Rishikesh Retreat</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#testimonials">Success Stories</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#book">Contact Us</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="terms.html">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Newsletter</h4>
+                        <p>Get updates on new retreats and exclusive offers</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email" required>
+                            <button type="submit">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12" />
+                                    <polyline points="12 5 19 12 12 19" />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Grow on Trip. All rights reserved. Crafted with ❤️ for transformative journeys.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
